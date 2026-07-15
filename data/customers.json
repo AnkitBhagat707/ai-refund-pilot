@@ -1,0 +1,137 @@
+[
+  {
+    "id": "CUST-1001",
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@example.com",
+    "phone": "+91-9876543210",
+    "loyaltyTier": "Gold",
+    "refundHistory": 0,
+    "orders": ["ORD-1001"]
+  },
+  {
+    "id": "CUST-1002",
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "phone": "+91-9876543211",
+    "loyaltyTier": "Silver",
+    "refundHistory": 1,
+    "orders": ["ORD-1002"]
+  },
+  {
+    "id": "CUST-1003",
+    "name": "Amit Singh",
+    "email": "amit.singh@example.com",
+    "phone": "+91-9876543212",
+    "loyaltyTier": "Platinum",
+    "refundHistory": 0,
+    "orders": ["ORD-1003"]
+  },
+  {
+    "id": "CUST-1004",
+    "name": "Neha Gupta",
+    "email": "neha.gupta@example.com",
+    "phone": "+91-9876543213",
+    "loyaltyTier": "Gold",
+    "refundHistory": 2,
+    "orders": ["ORD-1004"]
+  },
+  {
+    "id": "CUST-1005",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@example.com",
+    "phone": "+91-9876543214",
+    "loyaltyTier": "Silver",
+    "refundHistory": 0,
+    "orders": ["ORD-1005"]
+  },
+  {
+    "id": "CUST-1006",
+    "name": "Sneha Kapoor",
+    "email": "sneha.kapoor@example.com",
+    "phone": "+91-9876543215",
+    "loyaltyTier": "Gold",
+    "refundHistory": 1,
+    "orders": ["ORD-1006"]
+  },
+  {
+    "id": "CUST-1007",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.com",
+    "phone": "+91-9876543216",
+    "loyaltyTier": "Silver",
+    "refundHistory": 0,
+    "orders": ["ORD-1007"]
+  },
+  {
+    "id": "CUST-1008",
+    "name": "Kavya Iyer",
+    "email": "kavya.iyer@example.com",
+    "phone": "+91-9876543217",
+    "loyaltyTier": "Platinum",
+    "refundHistory": 0,
+    "orders": ["ORD-1008"]
+  },
+  {
+    "id": "CUST-1009",
+    "name": "Vikram Patel",
+    "email": "vikram.patel@example.com",
+    "phone": "+91-9876543218",
+    "loyaltyTier": "Gold",
+    "refundHistory": 3,
+    "orders": ["ORD-1009"]
+  },
+  {
+    "id": "CUST-1010",
+    "name": "Ananya Das",
+    "email": "ananya.das@example.com",
+    "phone": "+91-9876543219",
+    "loyaltyTier": "Silver",
+    "refundHistory": 0,
+    "orders": ["ORD-1010"]
+  },
+  {
+    "id": "CUST-1011",
+    "name": "Karan Joshi",
+    "email": "karan.joshi@example.com",
+    "phone": "+91-9876543220",
+    "loyaltyTier": "Gold",
+    "refundHistory": 1,
+    "orders": ["ORD-1011"]
+  },
+  {
+    "id": "CUST-1012",
+    "name": "Pooja Mishra",
+    "email": "pooja.mishra@example.com",
+    "phone": "+91-9876543221",
+    "loyaltyTier": "Silver",
+    "refundHistory": 0,
+    "orders": ["ORD-1012"]
+  },
+  {
+    "id": "CUST-1013",
+    "name": "Aditya Roy",
+    "email": "aditya.roy@example.com",
+    "phone": "+91-9876543222",
+    "loyaltyTier": "Platinum",
+    "refundHistory": 2,
+    "orders": ["ORD-1013"]
+  },
+  {
+    "id": "CUST-1014",
+    "name": "Meera Reddy",
+    "email": "meera.reddy@example.com",
+    "phone": "+91-9876543223",
+    "loyaltyTier": "Gold",
+    "refundHistory": 0,
+    "orders": ["ORD-1014"]
+  },
+  {
+    "id": "CUST-1015",
+    "name": "Siddharth Jain",
+    "email": "siddharth.jain@example.com",
+    "phone": "+91-9876543224",
+    "loyaltyTier": "Silver",
+    "refundHistory": 1,
+    "orders": ["ORD-1015"]
+  }
+]

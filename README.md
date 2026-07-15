@@ -1,36 +1,202 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 AI Refund Pilot
 
-## Getting Started
+An AI-powered customer support assistant that automates e-commerce refund decisions using **LangGraph**, **LangChain**, **Groq LLM**, **Next.js**, and **TypeScript**.
 
-First, run the development server:
+The application validates refund requests based on predefined business policies, explains its reasoning, and generates a professional customer response.
+
+---
+
+# ✨ Features
+
+- 🤖 AI-powered refund assistant
+- 🧠 LangGraph agent workflow
+- ⚡ Groq LLM integration
+- 📦 Order lookup
+- 👤 Customer lookup
+- 📋 Refund policy evaluation
+- 💬 Chat interface
+- 📝 Agent reasoning panel
+- ✅ Final refund decision
+- ⏳ Loading state
+- ⌨️ Enter-to-send support
+- 🔄 Auto-scrolling chat
+- 🛡️ Error handling
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+
+## AI
+
+- LangGraph
+- LangChain
+- Groq
+
+## Validation
+
+- Zod
+
+---
+
+# 📂 Project Structure
+
+```text
+app/
+ ├── api/
+ │    └── chat/
+ │         └── route.ts
+ │
+ ├── page.tsx
+ │
+agent/
+ ├── graph.ts
+ ├── workflow.ts
+ ├── state.ts
+ ├── prompts.ts
+ └── extractOrder.ts
+ │
+components/
+ ├── chat/
+ ├── dashboard/
+ ├── layout/
+ └── ui/
+ │
+data/
+ │
+tools/
+ │
+types/
+ │
+lib/
+```
+
+---
+
+# 🧠 LangGraph Workflow
+
+```text
+User Request
+      │
+      ▼
+Extract Order ID
+      │
+      ▼
+Find Order
+      │
+      ▼
+Find Customer
+      │
+      ▼
+Refund Policy Check
+      │
+      ▼
+Groq LLM
+      │
+      ▼
+Reasoning + Decision
+      │
+      ▼
+Frontend Response
+```
+
+---
+
+# 🚀 Getting Started
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 📡 API
 
-To learn more about Next.js, take a look at the following resources:
+## POST
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+/api/chat
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Request
 
-## Deploy on Vercel
+```json
+{
+  "message": "I want refund for ORD-1004"
+}
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Response
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```json
+{
+  "success": true,
+  "data": {
+    "reasoning": [
+      "...",
+      "...",
+      "..."
+    ],
+    "decision": "REJECTED",
+    "finalResponse": "..."
+  }
+}
+```
+
+---
+
+# 📷 Screenshots
+
+Add screenshots here after deployment.
+
+- Home Screen
+- Chat Interface
+- Agent Reasoning
+- Final Decision
+
+---
+
+# 🔮 Future Improvements
+
+- Authentication
+- Database integration
+- Real order management
+- Admin dashboard
+- Email notifications
+- Multi-language support
+- Human escalation workflow
+
+---
+
+# 👨‍💻 Author
+
+**Ankit Raj**
+
+- GitHub: https://github.com/AnkitBhagat707
+- Portfolio: https://ankit-portfolio-pi-one.vercel.app/
+
+---
+
+# 📄 License
+
+This project was built for learning and technical assessment purposes.

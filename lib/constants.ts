@@ -1,0 +1,5 @@
+export const DECISIONS = {
+  APPROVED: "APPROVED",
+  REJECTED: "REJECTED",
+  MANUAL_REVIEW: "MANUAL_REVIEW",
+} as const;
